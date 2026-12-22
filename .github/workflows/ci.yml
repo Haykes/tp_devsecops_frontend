@@ -16,7 +16,7 @@ jobs:
           persist-credentials: false
 
       - name: Tester le client
-        run: npm install && npm test -- --watchAll=false --runInBand
+        run: npm ci && npm test
 
       - name: Construire l’image
         run: docker build -t tp_devsecops_frontend:test .
